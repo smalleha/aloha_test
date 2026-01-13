@@ -1,0 +1,2 @@
+imu_pkg:livox_ros_driver2:plugin/rviz_navi_multi_goals_pub_plugin/navi_multi_goals_pub_rviz_plugin:pointcloud_to_laserscan:rf2o_laser_odometry-master:rslidar_sdk:tracer_ros/tracer_base:tracer_ros/tracer_bringup:tracer_ros/tracer_msgs:ugv_sdk
+-DCATKIN_DEVEL_PREFIX=/home/agilex/agilex_ws/devel -DCMAKE_INSTALL_PREFIX=/home/agilex/agilex_ws/install -G Unix Makefiles
